@@ -36,4 +36,5 @@
 ## Präsentation als PDF:
 [geopilot_usermeeting_20260420.pdf](https://github.com/user-attachments/files/32241100/geopilot_usermeeting_20260420.pdf)
 
-
+***************
+Protokolle der vorherigen ilicop-usergroup können hier eingesehen werden: https://github.com/geowerkstatt/interlis-check-service/wiki/Anwender:innen-Gruppe
